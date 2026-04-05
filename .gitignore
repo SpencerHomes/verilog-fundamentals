@@ -1,0 +1,11 @@
+# Ignore compiled simulation binaries
+sim_*
+*.vvp
+*.out
+
+# Ignore massive waveform files
+*.vcd
+*.fst
+
+# Ignore temporary files
+*.log
